@@ -52,7 +52,7 @@
 
 - Mysql 구축
 - Java8 설치
-- git 설치
+
 
 ### github 저장소
 
