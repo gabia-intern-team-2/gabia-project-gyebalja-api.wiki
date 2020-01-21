@@ -42,9 +42,7 @@
 
 - ERD 마무리
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f492df6e-7ef2-4390-897b-bc02922286c9/db2.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f492df6e-7ef2-4390-897b-bc02922286c9/db2.png)
-
-[https://www.erdcloud.com/d/4wF6cdyCHJaegJsQG](https://www.erdcloud.com/d/4wF6cdyCHJaegJsQG)
+https://www.erdcloud.com/d/4wF6cdyCHJaegJsQG
 
 - 데이터베이스 테이블 생성
 
