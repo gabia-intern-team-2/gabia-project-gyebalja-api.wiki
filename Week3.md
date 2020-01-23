@@ -67,11 +67,12 @@ https://www.erdcloud.com/d/4wF6cdyCHJaegJsQG
 
 ## 질문 사항
 
---
+- 게시판 댓글 개수 구현
 
 ## 발생 이슈
 
---
+- POST 테스트 코드 -> 연관 관계에 맞는 데이터 다 삽입해줘야 함
+- 테이블 필드명 -> Java 예약어
 
 ## 이슈 해결
 
@@ -79,7 +80,9 @@ https://www.erdcloud.com/d/4wF6cdyCHJaegJsQG
 
 ## 피드백 내용
 
---
+- ERD Diagram 각 열에 맞춰 잘 작성할 것
+- 필드명 단축 / 통일할 것
+
 
 ## 향후 개선 사항
 
