@@ -83,6 +83,7 @@
 - import에는 *사용을 자제하고 사용하는 가급적 사용하는 클래스만 import해줄 것
 - assertThat으로 검증 할경우 usingRecursiveComparison을 사용하는 건 어떤지
 - given절의 값 세팅의 경우 private 메서드를 만들어서 재사용하거나 @Before을 사용하는 것은 어떤지
+- Vue를 빨리 시작해라
 
 <br>
 
