@@ -15,12 +15,16 @@
 - ~~테스트코드 작성을 잘하자~~
 
 -> 적용 예정
+
 <br>
 
 ## 해야 할 일
 - Entity 설계 및 구현
+
 - 기본 Repository 구현
+
 - gitlab에 merge request 가이드라인에 맞춰 사용
+
 - 테스트코드 작성
 
 <br>
