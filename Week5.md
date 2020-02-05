@@ -59,7 +59,7 @@
 - ~~OneToMany 단방향 관계 매핑?~~
 - ~~DB 제약조건 때문에 테스트코드 작성시 given의 insert구문이 복잡~~
 - 테스트 코드 then절의 assertThat 검증을 어느 범위까지 해줘야하는지
--
+
 
 <br>
 
