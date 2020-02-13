@@ -47,7 +47,7 @@ X
 
 - 지난주 : Entity
 
-- 이번주 : Controller, Service, DTO, TestCode, Exception, ResponseDTO ... (10 개 중 7개?)
+- 이번주 : Controller, Service, DTO, TestCode, Exception, ResponseDTO ...
 
 
 ### 프론트 개발 및 API 연결
