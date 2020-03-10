@@ -69,13 +69,13 @@
 
 ## 발생 이슈
 
-- 
+- Hiworks OAuth 2.0 Redirect 오류 (Redirect X)
 
 <br>
 
 ## 이슈 해결
 
--
+- Hiworks OAuth App 관리자 승인으로 해결
 
 <br>
 
